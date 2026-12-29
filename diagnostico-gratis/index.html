@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Autodiagnóstico gratis | Sistema Empresarial</title>
+<meta name="description" content="Responde 12 preguntas y descubre en 2 minutos qué tan organizado está tu negocio y cuáles son las 3 áreas que más te están frenando. Gratis.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="¿Qué tan organizado está tu negocio? · Autodiagnóstico gratis">
+<meta property="og:description" content="12 preguntas, 2 minutos. Mira tu puntaje y las 3 áreas que más te están frenando.">
+<meta property="og:image" content="https://sergioagc26.github.io/sistema-empresarial/assets/diagnostico-360-portada.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0E1C17">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../styles.css?v=9">
+<link rel="stylesheet" href="../analytics.css?v=1">
+<link rel="stylesheet" href="../mini.css?v=1">
+</head>
+<body class="mini-page">
+<a class="skip" href="#main">Ir al contenido</a>
+
+<header class="mini-top">
+ <div class="wrap mini-top-in">
+  <a href="../" aria-label="Volver a Sistema Empresarial"><img src="../assets/logo-inverso.svg" width="150" height="52" alt="Sistema Empresarial · por Notion H@use"></a>
+  <a class="mini-back" href="../">Ver la web <span aria-hidden="true">→</span></a>
+ </div>
+</header>
+
+<main id="main" class="mini-stage">
+ <div class="hero-glow" aria-hidden="true"></div>
+ <div class="mini-wrap" data-quiz>
+
+  <!-- 1 · Inicio -->
+  <section class="mini-step" data-step="intro">
+   <p class="kicker"><span class="dot"></span>Autodiagnóstico gratis · 2 minutos</p>
+   <h1>¿Qué tan <em>organizado</em> está tu negocio?</h1>
+   <p class="mini-lead">Responde 12 preguntas, una por cada área. Al final ves tu puntaje y las 3 áreas que más te están frenando.</p>
+   <button type="button" class="btn btn-lime" data-start>Empezar ahora <span aria-hidden="true">→</span></button>
+   <ul class="mini-facts">
+    <li><b>12</b> preguntas de un toque</li>
+    <li><b>2</b> minutos</li>
+    <li><b>0</b> pesos</li>
+   </ul>
+  </section>
+
+  <!-- 2 · Preguntas -->
+  <section class="mini-step" data-step="quiz" hidden>
+   <div class="mini-progress" role="progressbar" aria-valuemin="0" aria-valuemax="12" aria-valuenow="0" aria-label="Avance del autodiagnóstico"><i data-bar></i></div>
+   <div class="mini-card" data-card>
+    <p class="mini-count" data-count></p>
+    <p class="mini-area"><span data-icon></span><b data-area></b></p>
+    <h2 data-question tabindex="-1"></h2>
+    <div class="mini-options" data-options>
+     <button type="button" data-v="2"><b>Sí</b><small>Lo tengo y funciona</small></button>
+     <button type="button" data-v="1"><b>A medias</b><small>Existe, pero falla</small></button>
+     <button type="button" data-v="0"><b>No</b><small>No lo tengo</small></button>
+    </div>
+    <button type="button" class="mini-prev" data-prev>← Pregunta anterior</button>
+   </div>
+  </section>
+
+  <!-- 3 · Datos -->
+  <section class="mini-step" data-step="gate" hidden>
+   <div class="mini-gate">
+    <div class="mini-gate-copy">
+     <p class="kicker"><span class="dot"></span>Tu resultado está listo</p>
+     <h2 tabindex="-1" data-gate-title>¿A quién se lo mostramos?</h2>
+     <p>Déjanos tus datos para ver tu puntaje ahora mismo. Te escribimos por WhatsApp con una recomendación para tu área más débil.</p>
+     <div class="mini-blur" aria-hidden="true"><b>??</b><span>/100</span><i></i><i></i><i></i></div>
+    </div>
+    <form class="diag-form mini-form" id="mini-form" novalidate>
+     <label for="m-name">Nombre</label>
+     <input id="m-name" name="name" required maxlength="100" autocomplete="name" placeholder="¿Cómo te llamas?">
+     <label for="m-phone">WhatsApp</label>
+     <input id="m-phone" name="phone" type="tel" required maxlength="25" autocomplete="tel" inputmode="tel" placeholder="+57 300 000 0000">
+     <label for="m-email">Correo</label>
+     <input id="m-email" name="email" type="email" required maxlength="254" autocomplete="email" placeholder="nombre@correo.com">
+     <label for="m-company">Tu negocio <small>(opcional)</small></label>
+     <input id="m-company" name="company" maxlength="120" autocomplete="organization" placeholder="Nombre o tipo de negocio">
+     <div class="trap" aria-hidden="true"><label for="m-website">Deja este campo vacío</label><input id="m-website" name="website" tabindex="-1" autocomplete="off"></div>
+     <label class="consent"><input type="checkbox" id="m-consent" required><span>Acepto que Notion H@use use mis datos para enviarme mi resultado y contactarme. <a href="#m-datos">Ver cómo</a></span></label>
+     <button type="submit" class="btn btn-lime full" id="m-send">Ver mi resultado <span aria-hidden="true">→</span></button>
+     <details id="m-datos"><summary>Cómo usamos tus datos</summary><p>Notion H@use, a cargo de Sergio García, usa tu nombre, WhatsApp, correo y tus respuestas para registrar tu autodiagnóstico y contactarte (Notion, Make y Gmail). Para consultar, corregir o eliminar tus datos escribe a sergio.agc.26@gmail.com.</p></details>
+    </form>
+   </div>
+  </section>
+
+  <!-- 4 · Resultado -->
+  <section class="mini-step" data-step="result" hidden>
+   <div class="mini-result">
+    <div class="mini-score">
+     <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52"/><circle class="arc" cx="60" cy="60" r="52" data-arc/></svg>
+     <p><b data-score>0</b><span>/100</span></p>
+    </div>
+    <div class="mini-verdict">
+     <p class="kicker"><span class="dot"></span><span data-hello></span></p>
+     <h2 tabindex="-1" data-level></h2>
+     <p data-level-text></p>
+    </div>
+   </div>
+
+   <div class="mini-groups" data-groups></div>
+
+   <div class="mini-prio">
+    <h3 data-prio-title>Tus 3 prioridades</h3>
+    <ol data-prio></ol>
+   </div>
+
+   <div class="mini-next">
+    <h3>¿Qué sigue?</h3>
+    <p>Esto es una autoevaluación: muestra dónde mirar. Para saber <b>qué hacer primero y cómo</b>, escríbenos o pide el Diagnóstico 360°.</p>
+    <div class="mini-cta">
+     <a class="btn btn-lime" data-wa href="https://wa.me/573003480567" target="_blank" rel="noopener"><img src="../assets/logos/whatsapp.svg" width="20" height="20" alt="">Hablar de mi resultado</a>
+     <a class="btn btn-ghost" href="../?utm_source=autodiagnostico#diagnostico" data-cta="mini-360">Quiero el Diagnóstico 360° <span aria-hidden="true">→</span></a>
+    </div>
+    <p class="mini-note">Resultado orientativo según tus respuestas. No reemplaza el Diagnóstico Empresarial 360°.</p>
+   </div>
+  </section>
+
+ </div>
+</main>
+
+<footer class="site-footer">
+ <div class="wrap foot-in">
+  <img src="../assets/logo-inverso.svg" width="160" height="56" alt="Sistema Empresarial · por Notion H@use">
+  <span>© 2026 Notion H@use · Sogamoso, Colombia</span>
+ </div>
+</footer>
+
+<script src="../analytics.js?v=4"></script>
+<script src="../mini.js?v=1"></script>
+</body>
+</html>

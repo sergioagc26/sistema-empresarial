@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 132">
+  <text x="4" y="96" font-family="Avenir Next, Avenir, Helvetica Neue, Arial" font-weight="900" font-size="100" fill="#17394a" textLength="186" lengthAdjust="spacingAndGlyphs">TEV</text>
+  <path d="M188 96 L236 20 L286 96 L262 96 L236 54 L212 96 Z" fill="#17394a"/>
+  <path d="M206 96 C218 86 228 84 238 88 C250 93 262 93 276 84 L286 96 Z" fill="#17394a"/>
+  <path d="M200 84 C214 74 226 73 238 79 C252 86 264 86 280 76 L284 84 C268 94 254 95 238 88 C226 82 215 83 204 91 Z" fill="#2a9d9f"/>
+  <circle cx="278" cy="20" r="12" fill="#ee6c4d"/>
+  <text x="150" y="127" text-anchor="middle" font-family="Avenir Next, Avenir, Helvetica Neue, Arial" font-weight="700" font-size="17" letter-spacing="5.2" fill="#17394a">MONTAÑA · MAR · RÍO</text>
+</svg>
